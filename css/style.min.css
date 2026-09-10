@@ -17290,13 +17290,13 @@ label textarea {
    z-index: 0;
 }
 
-.management::before {
+/* .management::before {
    z-index: -1;
    width: 10.375rem;
    height: 10.813rem;
    bottom: 2rem;
    left: -5.1875rem;
-}
+} */
 
 .management::after {
    width: 8.75rem;
