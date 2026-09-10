@@ -17299,6 +17299,7 @@ label textarea {
 }
 
 .management::after {
+   display: none;
    width: 8.75rem;
    height: 8.75rem;
    right: -4.375rem;
