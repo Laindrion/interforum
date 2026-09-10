@@ -17310,12 +17310,13 @@ label textarea {
    position: relative;
 }
 
-/* .management .row::before {
+.management .row::before {
+   display: none;
    width: 2.875rem;
    height: 3rem;
    bottom: -4.75rem;
    right: 30%;
-} */
+}
 
 .management__item {
    display: -webkit-box;
